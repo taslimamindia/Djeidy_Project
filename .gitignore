@@ -1,0 +1,5 @@
+database.db
+main.ipynb
+
+backend/.env
+backend/logs/app.log

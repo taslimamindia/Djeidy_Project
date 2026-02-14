@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+aiomysql
+python-dotenv
+jinja2
+python-multipart
+pyinstaller
+python-jose[cryptography]
+fastapi-users[sqlalchemy]
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+alembic
