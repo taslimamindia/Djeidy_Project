@@ -3,3 +3,4 @@ main.ipynb
 
 backend/.env
 backend/logs/app.log
+backend/migrations/versions/[A-Za-z]*.py
